@@ -1,0 +1,1 @@
+![Tela principal](https://github.com/mauricioqvp/assets/blob/main/DSMeta/DSMeta.png)
